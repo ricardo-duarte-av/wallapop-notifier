@@ -1,0 +1,16 @@
+matrix:
+  homeserver: "https://matrix.org"
+  user_id: "@wallapopbot:matrix.org"
+  access_token: "syt_..."      # token auth (obtain via your client or /login)
+  room_id: "!abc:matrix.org"   # room to post notifications / accept commands
+wallapop:
+  site: "https://es.wallapop.com"  # item links + request origin (es / it / pt …)
+  language: "es-ES"                # category names and Accept-Language
+  latitude: 40.4168                # every search is centred here (default: Madrid)
+  longitude: -3.7038
+  distance_km: 0                   # search radius; 0 = Wallapop's default
+poll:
+  interval_seconds: 300        # global default poll cadence
+  max_pages: 10                # safety cap on pagination per search
+  jitter_percent: 10           # spread each tick by ±this much (0-50, 0 disables)
+db_path: "./wallapop.db"
